@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF50-Hello PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@a1a1cb8e5039b8f34981cc45a6a1a9e26b4ae669/images/MF50-Hello-render.png)
+![MF50-Hello PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@f6e6212535b2b065cbb1583eb606e92d3c13d8f6/images/MF50-Hello-render.png)
