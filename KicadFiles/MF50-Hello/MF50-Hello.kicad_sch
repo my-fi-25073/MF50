@@ -8678,7 +8678,7 @@
 		(at 69.85 215.9)
 		(uuid "07eed8bf-a2bd-41c9-b1bc-5c4c206aac54")
 	)
-	(global_label "Col12"
+	(global_label "Col11"
 		(shape input)
 		(at 69.85 218.44 180)
 		(fields_autoplaced yes)
@@ -8702,9 +8702,9 @@
 			)
 		)
 	)
-	(global_label "Col11"
+	(global_label "Col0"
 		(shape input)
-		(at 69.85 220.98 180)
+		(at 69.85 254 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8714,7 +8714,7 @@
 		)
 		(uuid "fdeb104e-d4b7-4382-8b62-4eb052abb59b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 220.98 0)
+			(at 61.9058 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8734,7 +8734,7 @@
 		(at 69.85 210.82)
 		(uuid "828f42df-51b1-40c7-9123-e1b87bff2851")
 	)
-	(global_label "Col9"
+	(global_label "Row3"
 		(shape input)
 		(at 105.41 198.12 0)
 		(fields_autoplaced yes)
@@ -8782,7 +8782,7 @@
 			)
 		)
 	)
-	(global_label "Row3"
+	(global_label "Col10"
 		(shape input)
 		(at 105.41 203.2 0)
 		(fields_autoplaced yes)
@@ -8806,7 +8806,7 @@
 			)
 		)
 	)
-	(global_label "Col8"
+	(global_label "Col9"
 		(shape input)
 		(at 105.41 205.74 0)
 		(fields_autoplaced yes)
@@ -8830,7 +8830,7 @@
 			)
 		)
 	)
-	(global_label "Col7"
+	(global_label "Col8"
 		(shape input)
 		(at 105.41 208.28 0)
 		(fields_autoplaced yes)
@@ -8854,7 +8854,7 @@
 			)
 		)
 	)
-	(global_label "Col6"
+	(global_label "Col7"
 		(shape input)
 		(at 105.41 210.82 0)
 		(fields_autoplaced yes)
@@ -8878,7 +8878,7 @@
 			)
 		)
 	)
-	(global_label "Col5"
+	(global_label "Col6"
 		(shape input)
 		(at 105.41 213.36 0)
 		(fields_autoplaced yes)
@@ -8902,7 +8902,7 @@
 			)
 		)
 	)
-	(global_label "Col4"
+	(global_label "Col5"
 		(shape input)
 		(at 105.41 215.9 0)
 		(fields_autoplaced yes)
@@ -8926,7 +8926,7 @@
 			)
 		)
 	)
-	(global_label "Col3"
+	(global_label "Col4"
 		(shape input)
 		(at 69.85 226.06 180)
 		(fields_autoplaced yes)
@@ -8950,7 +8950,7 @@
 			)
 		)
 	)
-	(global_label "Col2"
+	(global_label "Col3"
 		(shape input)
 		(at 69.85 228.6 180)
 		(fields_autoplaced yes)
@@ -8974,7 +8974,7 @@
 			)
 		)
 	)
-	(global_label "Col1"
+	(global_label "Col2"
 		(shape input)
 		(at 69.85 231.14 180)
 		(fields_autoplaced yes)
@@ -8998,7 +8998,7 @@
 			)
 		)
 	)
-	(global_label "Col0"
+	(global_label "Col1"
 		(shape input)
 		(at 69.85 251.46 180)
 		(fields_autoplaced yes)
@@ -9023,12 +9023,12 @@
 		)
 	)
 	(no_connect
-		(at 69.85 254)
+		(at 69.85 220.98)
 		(uuid "34a01dfb-6da9-4647-9dfa-63cbd428df9a")
 	)
-	(global_label "Row1"
+	(global_label "Col12"
 		(shape input)
-		(at 69.85 256.54 180)
+		(at 69.85 246.38 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9038,7 +9038,7 @@
 		)
 		(uuid "cf3dafeb-a5cd-4202-9f0c-f468b624ee3a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 256.54 0)
+			(at 61.9058 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9186,7 +9186,7 @@
 			)
 		)
 	)
-	(global_label "Col10"
+	(global_label "Row1"
 		(shape input)
 		(at 69.85 233.68 180)
 		(fields_autoplaced yes)
@@ -9307,7 +9307,7 @@
 		)
 	)
 	(no_connect
-		(at 69.85 246.38)
+		(at 69.85 256.54)
 		(uuid "f97ef95e-fc25-4fd7-975e-5aadbebbc972")
 	)
 	(no_connect
@@ -18748,7 +18748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:Logo-MyFi_Silk"
+		(property "Footprint" "My-Fi Footprints:Logo-MyFi_10.5mm_Silk"
 			(at 267.97 189.23 0)
 			(hide yes)
 			(show_name no)

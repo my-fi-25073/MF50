@@ -593,7 +593,7 @@
           "solder_mask_bridge|256060625|18967500|e4cf4eef-743e-4048-b3ab-0233cda2c773|c5a27f3d-893f-41dc-bc98-af26d957587b",
           "registered 2fecc1ad76a8 S13 / MX14 · 선택 MX와 스테빌라이저"
         ]
-      ],
+      ,["hole_clearance|253600000|56115000|1ebd99ef-c15c-4511-ba79-35b7e64a9eea|e509fee3-dfef-4233-aa55-7a709b060e88","registered fbd136aa08e8 MX49 / S48 · 선택 MX와 스테빌라이저"],["hole_clearance|298843750|73895000|15888b98-f740-40de-911b-7909797fc7d2|707c7127-aa08-4742-aa91-5ee72b30027c","registered 1abef10224a2 MX67 / S66 · 선택 MX와 스테빌라이저"]],
       "meta": {
         "version": 2
       },
