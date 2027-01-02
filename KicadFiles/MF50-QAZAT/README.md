@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF50-QAZAT/README.md)
 
-[![MF50-QAZAT layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@bde347a93fe48f8afefbcfad8693252d26b58d24/layouts/MF50-QAZAT/multi-layout.png)](../../layouts/MF50-QAZAT/multi-layout.json)
+[![MF50-QAZAT layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@3756b657d2d063c5b94c9634eedf2a518bcb1c5d/layouts/MF50-QAZAT/multi-layout.png)](../../layouts/MF50-QAZAT/multi-layout.json)
 
 A separate column of three keys sits on each side of the main block. The right Shift has two positions.
 

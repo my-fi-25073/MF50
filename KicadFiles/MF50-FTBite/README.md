@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF50-FTBite/README.md)
 
-[![MF50-FTBite layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@955a704f09982d71f52bdb934be67aeb472d82d5/layouts/MF50-FTBite/multi-layout.png)](../../layouts/MF50-FTBite/multi-layout.json)
+[![MF50-FTBite layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@1d2e86740c6ce02359cfecd3b16e98ca80bed491/layouts/MF50-FTBite/multi-layout.png)](../../layouts/MF50-FTBite/multi-layout.json)
 
 FTBite starts as a full FT60 board. The function row, the navigation block and the four outer bottom-row keys (**BITE**) snap off, down to a 13U board with the MF40 13W outline.
 

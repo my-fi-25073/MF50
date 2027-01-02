@@ -1,6 +1,6 @@
 # MF50-Archipelago Layouts
 
-[All options](multi-layout.png) · [Combined KLE](multi-layout.json) · [Original KLE](original.json)
+[Layout overview](multi-layout.png) · [Combined KLE](multi-layout.json) · [Original KLE](original.json)
 
 | No. | Right Shift | Bottom modifiers | Spacebar | Keys | KLE |
 | ---: | --- | --- | --- | ---: | --- |

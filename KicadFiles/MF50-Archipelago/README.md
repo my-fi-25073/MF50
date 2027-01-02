@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF50-Archipelago/README.md)
 
-[![MF50-Archipelago layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@ddd84d9298b11ac21c496ed61363bc5c84aca96c/layouts/MF50-Archipelago/multi-layout.png)](../../layouts/MF50-Archipelago/multi-layout.json)
+[![MF50-Archipelago layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF50@dea103626f0f600f3bbe7aaae8d68babeb86dc41/layouts/MF50-Archipelago/multi-layout.png)](../../layouts/MF50-Archipelago/multi-layout.json)
 
 The right Shift, the bottom-row modifiers and the spacebar have options, for 12 layouts in total.
 
